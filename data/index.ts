@@ -94,7 +94,7 @@ export const projects = [
     id: 3,
     title: "Software de Gestión para Taquería",
     des: "Plataforma completa para registrar pedidos, controlar ventas y administrar inventario. Implementa transacciones, triggers y procedimientos en MySQL para garantizar consistencia y escalabilidad.",
-    img: "/taqueria.png",
+    img: "/Taqueria.png",
     iconLists: ["/next.svg", "/tail.svg", "/mysql.svg"],
     link: "https://github.com/AlanWaken1/Next_Dashboard_Taqueria",
   },
