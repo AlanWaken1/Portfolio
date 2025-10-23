@@ -3,6 +3,7 @@ export const navItems = [
   { name: "Inicio", link: "#hero" },
   { name: "Sobre mí", link: "#about" },
   { name: "Proyectos", link: "#projects" },
+{ name: "Servicios", link: "#servicios" },
   { name: "Filosofía", link: "#filosofia" },
   { name: "Trayectoria", link: "#trayectoria" },
   { name: "Contacto", link: "#contact" },
@@ -255,3 +256,47 @@ export const socialMedia = [
     link: "https://www.linkedin.com/in/alan-emmanuel-ambriz-calderon/",
   },
 ];
+
+// 💼 Servicios
+export const servicesData = {
+    features: [
+        "Sistema de inventario web (agregar, editar, eliminar productos)",
+        "Notificaciones automáticas (stock bajo, alertas importantes)",
+        "Generación de reportes descargables en Excel",
+        "Acceso desde cualquier dispositivo (computadora, tablet, celular)",
+        "Diseño responsive y fácil de usar",
+        "1 mes de soporte técnico incluido",
+    ],
+    idealFor: [
+        {
+            title: "Farmacias",
+            description: "Control de medicamentos, fechas de caducidad y alertas automáticas",
+            icon: "💊",
+        },
+        {
+            title: "Consultorios Médicos",
+            description: "Gestión de citas, expedientes y control de inventario médico",
+            icon: "🏥",
+        },
+        {
+            title: "Talleres Mecánicos",
+            description: "Control de repuestos, servicios y seguimiento de reparaciones",
+            icon: "🔧",
+        },
+        {
+            title: "Tiendas de Abarrotes",
+            description: "Inventario de productos, ventas y control de stock",
+            icon: "🏪",
+        },
+        {
+            title: "Restaurantes Pequeños",
+            description: "Gestión de menú, ingredientes y órdenes",
+            icon: "🍽️",
+        },
+        {
+            title: "Otros Negocios",
+            description: "Cualquier negocio que necesite control de inventario",
+            icon: "💼",
+        },
+    ],
+};

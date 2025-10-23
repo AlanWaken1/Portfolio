@@ -1,6 +1,5 @@
 import About from "@/components/About";
 import Approach from "@/components/Approach";
-import Clients from "@/components/Clients";
 import Experience from "@/components/Experience";
 import Footer from "@/components/Footer";
 import Grid from "@/components/Grid";
@@ -9,6 +8,7 @@ import RecentProjects from "@/components/RecentProjects";
 import { FloatingNav } from "@/components/ui/FloatingNav";
 import { navItems } from "@/data";
 import Tools from "@/components/Clients";
+import Services from "@/components/Services";
 
 export default function Home() {
   return (
@@ -19,6 +19,7 @@ export default function Home() {
         <About />
         <Grid />
         <RecentProjects />
+          <Services/>
         <Tools />
         <Experience />
         <Approach />

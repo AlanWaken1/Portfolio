@@ -39,7 +39,7 @@ const About = () => {
                   <div className="absolute inset-1 rounded-3xl bg-[linear-gradient(90deg,rgba(4,7,29,1)_0%,rgba(12,14,35,1)_100%)] flex items-center justify-center">
                     <div className="w-118 h-118 rounded-full bg-gradient-to-br from-emerald-300/30 to-blue-100/30 backdrop-blur-sm border border-white/[0.1] overflow-hidden transform group-hover:scale-105 transition-transform duration-500">
                       <img
-                        src="/profile.jpg"
+                        src="/me.jpeg"
                         alt="Alan - Developer"
                         className="w-full h-full object-cover"
                       />
